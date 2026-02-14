@@ -1,0 +1,8 @@
+# Ignore Data Files
+data/
+*.hdf5
+*.gwf
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
