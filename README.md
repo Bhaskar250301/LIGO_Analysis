@@ -13,7 +13,7 @@ The analysis focuses on two key aspects:
 
 ### 1. The Chirp (Time-Frequency Spectrogram)
 This Q-transform visualizes the characteristic frequency evolution of the binary black hole merger.
-![GW150914 Spectrogram](results/H-H1_LOSC_16_V2-1126259446-32._chirp.png)
+![H-H1_LOSC_16_V2-1126259446-32._chirp.png](results/H-H1_LOSC_16_V2-1126259446-32._chirp.png)
 *Figure 1: Time-frequency representation of the GW150914 event. The signal sweeps from ~35Hz to ~250Hz in <0.2 seconds, characteristic of a compact binary coalescence.*
 
 ### 2. Detector Noise Floor (ASD)
