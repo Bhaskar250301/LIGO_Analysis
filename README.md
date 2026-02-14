@@ -13,12 +13,12 @@ The analysis focuses on two key aspects:
 
 ### 1. The Chirp (Time-Frequency Spectrogram)
 This Q-transform visualizes the characteristic frequency evolution of the binary black hole merger.
-![H-H1_LOSC_16_V2-1126259446-32._chirp.png](results/H-H1_LOSC_16_V2-1126259446-32._chirp.png)
+![H-H1_LOSC_16_V2-1126259446-32._chirp.png](https://github.com/Bhaskar250301/LIGO_Analysis/blob/main/Results/H-H1_LOSC_16_V2-1126259446-32._chirp.png))
 *Figure 1: Time-frequency representation of the GW150914 event. The signal sweeps from ~35Hz to ~250Hz in <0.2 seconds, characteristic of a compact binary coalescence.*
 
 ### 2. Detector Noise Floor (ASD)
 An analysis of the background noise during the O1 observation run.
-![LIGO Noise ASD](results/H-H1_LOSC_16_V2-1126259446-32._ASD.png)
+![LIGO Noise ASD](https://github.com/Bhaskar250301/LIGO_Analysis/blob/main/Results/H-H1_LOSC_16_V2-1126259446-32._ASD.png)
 *Figure 2: Amplitude Spectral Density of the LIGO Hanford detector. Note the seismic wall below 20Hz and the 60Hz power mains harmonics.*
 
 ---
